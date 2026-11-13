@@ -1,4 +1,4 @@
-﻿#EXTM3U url-tvg="http://c.rv77.pw/epg.xml.gz"
+﻿#EXTM3U url-tvg="http://c.rv77.pw/epg.xml.gz; http://epg.cdntv.online/lite.xml.gz"
 #EXTINF:-1 tvg-logo="https://iptv-content.rv77.pw/336x192/5005.png"group-title="₀₁ 🇷🇺 Эфирное ТВ"catchup-days="6",Первый канал
 https://tv63jzjobifd.plinks-s-pro.cc/5005/index.m3u8?token=MfRyV7l4RDd6cg68
 #EXTINF:-1 tvg-logo="https://iptv-content.rv77.pw/336x192/6665.png"group-title="₀₁ 🇷🇺 Эфирное ТВ"catchup-days="6",Санкт-Петербург
